@@ -5,7 +5,7 @@
 
 A connect4 implementation
 
-You can view the currently deployed website here: [Beads](https://fildon.me/Beads/)
+You can view the currently deployed website here: [Beads](https://rupertmckay.com/Beads/)
 
 ## Getting Started
 
